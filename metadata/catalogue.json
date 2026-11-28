@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-troveon1545",
+  "source_url": "https://archive.org/details/troveon1545patronsbnfbtv1b10548006q",
+  "object": {
+    "title": "Patrons de diverses manieres inventez tres subtilement duysans a brodeurs et lingieres",
+    "author": "Jean Troveon",
+    "publisher": "Pierre de Sainte-Lucie",
+    "place": "Lyon",
+    "year": "1545",
+    "holder": "Bibliothèque nationale de France",
+    "accession": "Gallica btv1b10548006q"
+  },
+  "overview": {
+    "catalogue_note": "Pattern plates n9 to n39 are mostly freehand scroll and interlace designs printed over a ruled grid (not counted, not read). Only n25 is a true counted white-line chart."
+  },
+  "dataset_catalogue": {
+    "code": "troveon1545",
+    "title": "Patrons de diverses manieres inventez tres subtilement duysans a brodeurs et lingieres",
+    "author": "Jean Troveon",
+    "publisher": "Pierre de Sainte-Lucie",
+    "place": "Lyon",
+    "country": "France",
+    "year": "1545",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Bibliothèque nationale de France",
+    "holder_place": "Paris",
+    "accession": "Gallica btv1b10548006q",
+    "record_url": "https://archive.org/details/troveon1545patronsbnfbtv1b10548006q",
+    "rights": "Public domain work (1545); Gallica scan terms (free non-commercial reuse)",
+    "rights_source": "BnF Gallica conditions of use; archive.org copy lists CC BY-NC-SA 4.0; only extracted grids are published",
+    "images": "46",
+    "chart_plates": "",
+    "notes": "Pattern plates n9 to n39 are mostly freehand scroll and interlace designs printed over a ruled grid (not counted, not read). Only n25 is a true counted white-line chart.",
+    "lat": "45.764",
+    "lon": "4.8357",
+    "status": "partly digitised (1 chart)",
+    "first_edition": "1545",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/troveon1545patronsbnfbtv1b10548006q",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/troveon1545patronsbnfbtv1b10548006q",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
