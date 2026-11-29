@@ -53,7 +53,22 @@
   "provenance": [],
   "exhibition_history": [],
   "catalogue_raisonne": [],
-  "references": [],
+  "references": [
+    {
+      "title": "Design Elements of Renaissance Embroidery, vol. 1",
+      "url": "https://archive.org/details/CEPRDesignElements2016",
+      "year": 2016,
+      "role": "secondary chart reference",
+      "scope": "Comparative reference for the 1545 Patrons de diverses manieres compilation. The bibliography lists a BnF witness and an 1872 reprint."
+    },
+    {
+      "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
+      "url": "https://archive.org/details/Hough2017EarlyModernCEPR",
+      "year": 2017,
+      "role": "bibliographic index",
+      "scope": "Bibliographic index for identifying editions and scan witnesses."
+    }
+  ],
   "section_status": {
     "provenance": "not_available_in_consulted_records",
     "exhibition_history": "not_available_in_consulted_records",
