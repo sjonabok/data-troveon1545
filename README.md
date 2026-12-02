@@ -2,7 +2,7 @@
 
 This draft contains 1 existing Sjónabók grids. The chart ledger contains 0 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-troveon1545/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-troveon1545/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/troveon1545patronsbnfbtv1b10548006q)
 
